@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "url": "https://github.com/NoThing2LoseTR/versanda/raw/indir/Versanda_v0.0.1.zip",
+  "size": 14918477,
+  "sha256": "22ee4ede409c741edac6b59879d9e398742991f3612421db979491f846f1bcd2",
+  "notes": {
+    "tr": [
+      "İlk herkese açık sürüm.",
+      "Tanı kaydı açık kalmışsa bu sürüme geçerken bir kez kapatılır; açıkken program her açılışta uyarır."
+    ]
+  }
+}
