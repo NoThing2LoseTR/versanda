@@ -1,0 +1,75 @@
+Versanda
+========
+Versanda'nın kendi kodu MIT lisanslıdır. Lisansın metni:
+
+MIT License
+
+Copyright (c) 2026 NoThing2LoseTR
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+Aşağıdakiler pakette gelen ya da programın indirdiği hazır parçalardır; her biri kendi lisansını taşır.
+
+satir_okuyucu.onnx
+==================
+PaddleOCR PP-OCRv4 yazı tanıma modeli (ch_PP-OCRv4_rec_infer), ONNX biçiminde.
+
+Kaynak : PaddleOCR (https://github.com/PaddlePaddle/PaddleOCR), Copyright (c) PaddlePaddle Authors.
+ONNX   : RapidOCR projesinin (https://github.com/RapidAI/RapidOCR) rapidocr-onnxruntime 1.4.4 paketinden,
+         değiştirilmeden alınmıştır.
+Lisans : Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
+
+Oyun Çevirmeni bu modeli yalnızca ekrandaki yazı satırlarını okumak için, bilgisayarınızda (internete
+göndermeden) çalıştırır.
+
+
+satir_bulucu.onnx
+=================
+PaddleOCR PP-OCRv4 yazı bulma modeli (ch_PP-OCRv4_det_infer), ONNX biçiminde.
+
+Kaynak : PaddleOCR (https://github.com/PaddlePaddle/PaddleOCR), Copyright (c) PaddlePaddle Authors.
+ONNX   : RapidOCR projesinin (https://github.com/RapidAI/RapidOCR) rapidocr-onnxruntime 1.4.4 paketinden,
+         değiştirilmeden alınmıştır.
+Lisans : Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
+
+Oyun Çevirmeni bu modeli yalnızca ekrandaki yazı satırlarının yerini bulmak için, bilgisayarınızda (internete
+göndermeden) çalıştırır.
+
+
+Çevrim dışı çeviri modeli (pakette yoktur; program ilk açılışta indirir)
+======================================================================
+Meta AI "No Language Left Behind" NLLB-200 distilled 600M, CTranslate2 biçimine (8 bit) çevrilmiş hâli.
+
+Kaynak : https://huggingface.co/facebook/nllb-200-distilled-600M, Copyright (c) Meta Platforms, Inc.
+İndirme: Hugging Face (JustFrederik/nllb-200-distilled-600M-ct2-int8; yoksa aynı modelin diğer kopyaları)
+Lisans : CC-BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/) — ticari olmayan kullanım.
+
+Model bilgisayarınızda çalışır; çevrim dışı çeviride yazılar internete gönderilmez.
+
+
+sozcukler_en.txt
+================
+İngilizce sözcük listesi (~31 bin sözcük): aynı yazının iki okunuşundan hangisinin doğru olduğuna karar vermek
+için kullanılır (bkz. sozcukler.py). Yazılar bu listeyle bilgisayarınızda karşılaştırılır.
+
+Kaynak : wordfreq 3.1.1 (https://github.com/rspeer/wordfreq), Robyn Speer ve katkıda bulunanlar. Listedeki
+         sözcükler wordfreq'in İngilizce sıklık verisinden seçilmiştir (sıklık değerleri alınmamıştır).
+Lisans : wordfreq'in verisi Creative Commons Attribution-ShareAlike 4.0
+         (https://creativecommons.org/licenses/by-sa/4.0/); bu liste de aynı lisansla paylaşılır.

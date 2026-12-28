@@ -1,0 +1,47 @@
+# Oyun sözlüğü: programla birlikte gelen liste (her sürümde yenilenir; BU DOSYAYI DEĞİŞTİRMEYİN).
+# Kendi eklemeleriniz için Ayarlar > Çeviri > "Sözlüğü düzenle" penceresini kullanın: satırlarınız program
+# klasöründeki oyun_sozlugu.txt dosyasına yazılır; oradaki satır, buradaki aynı girdinin yerine geçer. Buradaki bir
+# satırı kullanmamak için o pencerede işaretini kaldırın (dosyanızda "!Ad" satırı olarak durur).
+#
+#   Ad                          çevrilmeyecek ad (olduğu gibi kalır)
+#   İngilizce = Türkçe          sabit karşılık
+#   İngilizce = Türkçe | yanlış1, yanlış2     çeviride görülürse düzeltilecek yanlış karşılıklar
+#
+# Ad, yazıda buradaki gibi (büyük harfle başlayarak) ya da TAMAMI BÜYÜK geçerse addır: "Whispers" bir kişidir,
+# küçük harfle yazılan "whispers" sıradan sözcüktür ve çevrilir. Terimde büyük-küçük harf ayrılmaz.
+
+# --- Remnant 2: kişiler (çevrilmez) ---
+Mudtooth
+Reggie
+Dwell
+Cass
+Wallace
+McCabe
+Rigs
+Brabus
+Whispers
+Clementine
+Norah
+Duane
+Nimue
+Andrew Ford
+
+# --- Remnant 2: yerler (çevrilmez) ---
+Ward 13
+Yaesha
+Losomn
+N'Erud
+
+# --- Terimler: makine çevirisinin yanlış ya da bir öyle bir böyle çevirdikleri ---
+# (Beğenmediğiniz karşılığı kendi dosyanızda değiştirin: "Relic = Yadigâr | Kalıntı" gibi.)
+# Görülenler: "Relic" tek başına "Kalıntı", cümlede "Yadigar"; "Iron" tek başına "Ütü" ("Forged Iron" ise "Dövme
+# Demir"); "Traveler" internetten "Gezgin", bilgisayardaki modelden "Seyahatçi"; "Concoction" internetten
+# "Karışım", modelden "Yapıştırmalık".
+Relic = Kalıntı | Yadigar, Yadigâr, Emanet, Relik
+Iron = Demir | Ütü
+Traveler = Gezgin | Seyahatçi, Yolcu
+Concoction = Karışım | Yapıştırmalık, Karışma
+Scrap = Hurda | Hurdalık
+
+# Başka oyunda yanlış olabileceği için KAPALI duran örnek (isterseniz kendi dosyanıza baştaki # olmadan yazın):
+# Ring = Yüzük | Halka          ("Dull Steel Ring" → "Donuk Çelik Halka" çıkmıştı)

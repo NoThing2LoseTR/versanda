@@ -1,0 +1,22 @@
+VERSANDA — Sürüm notları
+========================
+Sürüm numarası üç sayıdır: küçük güncellemede son sayı artar (0.0.1 → 0.0.2), büyük değişiklikte ortadaki (0.1.0).
+
+
+0.0.1 (Aralık 2026)
+-------------------
+İlk herkese açık sürüm.
+- Canlı ekran çevirisi (Alt + V), ekrandaki yazıları bir kez çevirme (Alt + C), yalnızca seçilen alanı izleme
+  (Alt + F5). Çeviri, yazının tam üstüne çekilen şeride yazılır.
+- Çeviri sırası: önce Google; yavaşsa ya da sınır koyarsa Microsoft; internet yoksa bilgisayardaki model.
+- Oyun sözlüğü: oyunun kendi adları çevrilmez ("Mudtooth", "Ward 13"), terimleri hep aynı çevrilir ("Relic" →
+  "Kalıntı"). Program sık geçen adları kendisi de bulur.
+- Okunmayacak yer: Discord'un oyunun üstünde gösterdiği adlar gibi yazıların yeri seçilir, orası okunmaz (Ayarlar >
+  Çeviri).
+- Kurulum tek dosyayla yapılır ve hiçbir şey sormaz. Program klasöründe çalıştırılan iki dosya vardır: kur.bat
+  (kurar, onarır) ve Versanda.bat (programı açar).
+- Program her açılışta yeni sürüm çıkmış mı diye bakar ve haber verir; siz istemeden indirmez, kurmaz (Ayarlar >
+  Bilgisayar > Güncelleme).
+
+BİLİNENLER
+- İmza yok: Windows kur.bat'ı çalıştırırken "bilinmeyen yayımcı" diyebilir (Daha fazla bilgi > Yine de çalıştır).

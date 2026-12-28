@@ -1,0 +1,265 @@
+VERSANDA — Kullanım Kılavuzu (sürüm 0.0.1)
+==========================================
+
+Oyunlardaki yabancı yazıları (altyazı, diyalog, menü, eşya açıklaması) Türkçeye çevirir: yazının tam üstüne bir
+şerit çeker ve çevirisini yazar. Her oyunda çalışır; oyunun dosyalarına dokunmaz, yalnızca ekranı okur.
+
+PROGRAM YENİDİR: her bilgisayarda ve her oyunda denenmedi. Sorun görürseniz programın GitHub sayfasından
+bildirin: https://github.com/NoThing2LoseTR/versanda
+
+Gerekenler: Windows 10 ya da 11 ve internet bağlantısı (kurulumda yaklaşık 1 GB iner). Program ücretsizdir, kaynak
+kodu açıktır (bkz. en altta LİSANSLAR). Sürümden sürüme ne değiştiği: GECMIS.txt
+(Bazı dosya ve klasör adlarında programın ilk adı olan "Oyun Çevirmeni" durur: oyun_cevirmeni.log gibi.)
+
+
+KURULUM
+-------
+  1) İndirdiğiniz zip'e sağ tıklayıp "Tümünü ayıkla" deyin (nereye açtığınız önemli değil). İçinden Versanda klasörü
+     çıkar. Zip'in içinden çalıştırmayın.
+  2) O klasördeki kur.bat'a çift tıklayın. Program imzalı değildir: Windows "bilinmeyen yayımcı" uyarısı verirse
+     "Daha fazla bilgi" > "Yine de çalıştır".
+  3) Gerisini kendisi yapar, hiçbir şey sormaz: Python yoksa kurar, programı C:\Versanda klasörüne kopyalar (her
+     zaman oraya kurulur; oraya yazılamıyorsa kullanıcı klasörünüzdeki AppData\Local\Versanda'ya), yaklaşık 400 MB
+     paket ve 650 MB'lık çevrim dışı çeviri modelini indirir (birkaç dakika), İngilizce / Rusça / Almanca ekran okuma
+     dili eksikse Windows'a kurar (bir kez yönetici izni sorar: "Evet" deyin).
+  4) Masaüstüne, Başlat menüsüne ve program klasörüne simgeli "Versanda" kısayolu koyar ve "Program şimdi açılsın
+     mı?" diye sorar.
+Kurulumdan sonra açtığınız klasörü ve zip'i silebilirsiniz.
+
+Program klasöründe (C:\Versanda) çalıştırılan iki dosya vardır:
+  - kur.bat      : kurar; sonradan yeniden çalıştırılırsa eksikleri tamamlar (onarır).
+  - Versanda.bat : programı açar. Kısayollar bunu gösterir. Programı başka bir programın uygulama rafına
+                   ekleyecekseniz bunun yerine simgeli "Versanda" kısayolunu ekleyin: adı ve simgesi doğru görünür.
+
+
+GÜNCELLEME
+----------
+- Program her açıldığında, 20 saniye sonra bir kez, yeni sürüm çıkmış mı diye bakar ve 3 satırlık pencerede haber
+  verir. Kendiliğinden indirmez, kurmaz (oyunun ortasında kapanmasın).
+- Ayarlar > Bilgisayar > Güncelleme: "Güncellemeyi denetle" ile istediğiniz an bakarsınız; yeni sürüm varsa önce "Yeni
+  sürümü indir", sonra "Şimdi güncelle". Program kapanır, eski program dosyalarını "yedek" klasörüne alır, yenilerini
+  yerine koyar ve yeniden açılır. İnen dosyanın boyutu ve özeti (SHA-256) yayımlananla aynı değilse kurulmaz.
+- İndirdiğiniz bir zip'i açmadan elle de seçebilirsiniz ("Güncelleme dosyası seç…"). Zip'i herhangi bir yere açıp
+  içindeki kur.bat'ı çalıştırmak da kurulumu yeniler.
+- Ayarlarınız, oyun sözlüğünüz ve çeviri belleğiniz yerinde kalır; sürüm her değiştiğinde ayarlar ve çeviri belleği
+  "yedek" klasörüne de kopyalanır. "Güncellerken ayarlarımı koru" kutusunu kapatırsanız bir sonraki sürüm başlangıç
+  ayarlarıyla açılır (bir kez); oyun sözlüğüne ve çeviri belleğine yine dokunulmaz.
+- Kendiliğinden bakmayı kapatmak için: "Yeni sürümü kendiliğinden denetle (her açılışta)" kutusu.
+
+
+KALDIRMA
+--------
+Programı kapatın; C:\Versanda klasörünü ve masaüstündeki, Başlat menüsündeki "Versanda" kısayollarını silin. Çevrim
+dışı çeviri modeli ortak bir klasörde durur (C:\ProgramData\OyunCevirmeni): onu da silebilirsiniz. Kurulum Python'u
+kendisi kurduysa o da Windows'un "Yüklü uygulamalar" listesinden kaldırılabilir.
+
+
+KISAYOLLAR
+----------
+  Alt + V    Canlı ekran çevirisi aç / kapat (ekran sürekli izlenir; yazıların üstünde şerit)
+  Alt + C    Ekrandaki yazıları şimdi bir kez çevir (yeniden basınca kalkar)
+  Alt + F5   Yalnızca bir alanı izle: alanı seç (isteğe bağlı)
+Alt'lı kısayola basınca tuş oyuna gitmez (Alt + V'de V'nin oyundaki işi tetiklenmez). Değiştirmek
+için: yan penceredeki şeritte "değiştir" ya da ⚙ Ayarlar > Kısayollar.
+
+
+NASIL KULLANILIR?
+-----------------
+- Alt + V: program ekranı sürekli izler; her İngilizce yazının tam üstüne gri bir şerit çekip
+  çevirisini yazar (çeviri sığmazsa yazı biraz küçülür ya da şerit aşağı uzar). Diyalog ilerledikçe
+  şeritler yenilenir, kaybolan yazının şeridi kalkar. Yeniden Alt + V: kapanır. Yan penceredeki "Canlı
+  çeviri: Açık / Kapalı" düğmesi aynı işi yapar.
+- Ayarlar > Görünüm > "Çeviriyi İngilizce yazının tam üstüne yaz" kaldırılırsa İngilizce görünür kalır:
+  şerit yazının üstüne, yer yoksa yanına ya da altına konur.
+- Discord, kanaldaki kişilerin adlarını oyunun üstünde gösteriyorsa program onları da çevirir. En kolayı Discord'un
+  kullanıcı ayarlarından oyun içi katmanı (Overlay) kapatmaktır. Kapatmak istemezseniz Ayarlar > Çeviri >
+  "Okunmayacak yer seç…" deyip listenin durduğu yeri fareyle seçin: program orayı okumaz. Birden çok yer
+  seçebilirsiniz; "Hepsini kaldır" geri alır.
+- Fare tıklamaları şeritlerden geçer; diyalog seçeneklerine yine tıklayabilirsiniz.
+- Çeviriler yan penceredeki listede de görünür; kaçırdığınız satırı oradan okursunuz (hepsi: Ayarlar >
+  Geçmiş).
+- Oyunun yazı dili Ayarlar > Çeviri > "Oyundaki yazıların dili"nde seçili olmalı (İngilizce, Rusça,
+  Almanca hazır; bir seferde bir dil okunur).
+- Oyunun kendi adları çevrilmesin, terimleri hep aynı çevrilsin diye: Ayarlar > Çeviri > "Oyun sözlüğü"
+  (bkz. aşağıda OYUN SÖZLÜĞÜ).
+- Film/dizi: teknik olarak çalışır (Alt + V ekrandaki altyazıyı çevirir); korumalı yayınlar siyah
+  yakalanabilir (denenmedi). Türkçe altyazı seçeneği varsa o her zaman daha iyidir.
+
+
+ÇEVRİM İÇİ / ÇEVRİM DIŞI ÇEVİRİ VE PERFORMANS RAPORU
+---------------------------------------------------
+Çeviri kipi Ayarlar > Çeviri > "Çeviri nereden gelsin?" bölümünden seçilir:
+  - Çevrim içi (varsayılan): Google çevirir. En doğrusu; ilk kez görülen yazı Google'ın yanıt süresi
+    kadar bekler. Google çeyrek saniyede yanıt vermezse aynı yazı Microsoft'a da sorulur, hangisi önce
+    gelirse o gösterilir. Gösterilen çeviri sonradan değişmez.
+  - Çevrim dışı: bilgisayardaki model çevirir (internet gerekmez; daha az doğru). Daha önce internetten
+    çevrilmiş yazı bellekten gelir (altındaki kutuyla kapatılır).
+Çevrim içi kipte sıra: Google; Google isteği "çok fazla istek" diye geri çevirirse (HTTP 429) ya da
+yanıt vermezse yedek hizmet Microsoft; ikisi de yanıt vermiyorsa (internet yok) bilgisayardaki
+model. Sınırda durum yazısı bunu söyler, bekleme süresince Google'a istek gitmez; süre dolunca tek
+istekle denenir (2, 5, 10, 20, 30, 60 dakika). Kipi yeniden "Çevrim içi" seçmek hemen bir kez denetir.
+İki çevrim içi hizmet de bir yazıyı çeviremezse o yazıyı model çevirir; art arda ikinci kez olunca
+"İnternet yok" denir, hizmetler 20 saniyede bir yoklanır.
+Çevrim dışı model işlemcide çalışır (ekran kartı belleği kullanmaz); yalnızca "Çevrim dışı" seçiliyken
+ya da internet kesilince belleğe yüklenir (~0,7 GB RAM). Model: Meta NLLB-200 distilled 600M (lisansı
+CC-BY-NC 4.0: ticari olmayan kullanım), Hugging Face'ten indirilir.
+Rapor: Ayarlar > Bilgisayar > "Raporu aç" performans_raporu.txt'yi açar (her kip ve durum ayrı BÖLÜM;
+işlemci, bellek, ekran kartı, çeviri süreleri, örnek çeviriler). Yeni deneme için aynı yerde "Ölçümü
+sıfırla". Sorun bildirirken: Ayarlar > Bilgisayar > "Deneme paketi hazırla" günlüğü, raporu ve tanı kayıtlarını tek
+zip'te toplar (içinde ne olduğu için bkz. aşağıda GİZLİLİK). Yazılar gecikiyor ya da bölünüyorsa önce
+aynı sekmedeki "Tanı kaydı tut"u açıp deneyin, paketi ondan sonra hazırlayın, sonra kutuyu kapatın (açık
+kaldıkça program her açılışta ana pencerede uyarır).
+
+
+OTOMATİK AYAR
+-------------
+Program her açılışta ekran sayısına, Windows sürümüne ve ekran kartına bakar; ilk açılışta ve donanım
+değişince en iyi ayarları kendisi seçer ve yan pencerede "OTOMATİK AYAR" satırlarıyla söyler.
+- İki ekran: çeviriler oyunun üstünde ve yan ekrandaki küçük pencerede.
+- Tek ekran: çeviriler oyunun üstünde; küçük pencere arkada kalır (Alt+Tab).
+Ayarlar > Bilgisayar > "Bilgisayarınız" bölümündeki "Yeniden tanıla" düğmesi seçimi yeniler; kutunun
+işaretini kaldırırsanız program ayarlara dokunmaz.
+
+
+YAN EKRANDAKİ PENCERE
+---------------------
+- Programı açınca yan ekranınızda bir pencere açılır (yeri ve boyutu kaydedilir). Dikey duran ekranda
+  kenarlarından tutup daraltabilirsiniz.
+- Bir satıra tıklarsanız panoya kopyalanır. Alttaki kutuya yazı yazıp Enter'a basarak da çeviri
+  yaptırabilirsiniz.
+- Üstte durum, altında çevirinin nereden geldiği yazar; sağında "Canlı çeviri: Açık / Kapalı" ve
+  "⚙ Ayarlar" düğmeleri durur.
+- En alttaki şeritte kısayollar yazar (yeri: Ayarlar > Görünüm). Küçük pencereyi kapatmak programı
+  kapatır.
+
+
+TAM EKRAN
+---------
+- Ekran DXGI ile yakalanır; oyun tam ekrandayken de okunur. Oyun Windows'ta "ana ekran" olarak ayarlı
+  monitörde açık olmalı.
+- Görüntü simsiyah gelirse ya da çeviri oyunun üstünde görünmezse oyunun görüntü modunu "Pencereli
+  tam ekran" yapın — görüntü birebir aynıdır.
+- 4K ekranın tamamı da okunur (küçültülerek). Program düşük öncelikte çalışır.
+- Windows 11'de önerilen: Ayarlar > Sistem > Ekran > Grafik > "Pencereli oyunlar için iyileştirmeler"
+  açık.
+
+
+AYARLAR (ayarlar.json; program kapalıyken Not Defteri ile)
+----------------------------------------------------------
+Çoğu ayar Ayarlar penceresinden yapılır. Ek olarak:
+  "translator" > "mode": "online" (varsayılan) | "offline"
+  "translator" > "hedge_after_s": Google bu kadar saniyede yanıt vermezse istek yinelensin
+     (varsayılan 0.6; 0: yinelenmez)
+  "translator" > "split_sentences": uzun yazı cümle cümle, aynı anda istensin (varsayılan false)
+  "translator" > "online_timeout_s": çevrim dışı model hazırken Google en çok kaç saniye beklensin
+     (varsayılan 2.5; sonra model çevirir)
+  "translator" > "offline_fallback" / "offline_auto_download": internet kesilince modele geçilsin /
+     model yoksa arka planda indirilsin (varsayılan true)
+  "translator" > "local_threads" / "local_beam": modelin işlemci çekirdeği / arama genişliği (0 =
+     kendiliğinden)
+  "translator" > "disk_cache": çeviriler ceviri_onbellek.json'da saklansın (varsayılan true)
+  "translator" > "glossary": düğme/menü sözcükleri programın kendi sözlüğünden çevrilsin (true)
+  "translator" > "game_glossary": oyun sözlüğü kullanılsın (varsayılan true; Ayarlar > Çeviri'deki
+     kutu)
+  "translator" > "offline_use_online_cache": çevrim dışı kipte, internetten çevrilmiş yazı bellekten
+     gelsin (varsayılan true; Ayarlar > Çeviri'deki kutu)
+  "translator" > "engine": "google" (varsayılan) | "deepl" | "ollama"; DeepL için "deepl_api_key"
+  "translator" > "backup_engine": "microsoft" (varsayılan) | "" — Google sınır koyar ya da yanıt
+     vermezse çeviren yedek çevrim içi hizmet; boş bırakılırsa doğrudan bilgisayardaki model çevirir
+  "translator" > "backup_after_s": Google bu kadar saniyede yanıt vermezse aynı yazı yedek hizmete de
+     sorulsun, önce gelen gösterilsin (varsayılan 0.25; Google genel olarak yavaşken beklenmeden ikisine
+     birden sorulur; 0: yedek hizmet yalnızca Google sınır koyunca ya da hiç yanıt vermeyince)
+  "ui" > "strip_font_add_pt": şerit yazısı kaç punto büyük olsun (varsayılan 2)
+  "ui" > "previous_line_seconds": önceki diyalog satırı kaç saniye kalsın (varsayılan 3)
+  "screen" > "settle_max_s" / "settle_calm_max_s": beliren yazının durulması en çok kaç saniye
+     beklensin (varsayılan 0.2 / 0.6; küçültmek erken ama yarım okumaya yol açabilir)
+  "screen" > "live_interval_s" / "live_fast_interval_s": ekrana bakma aralığı (varsayılan 0.2 / 0.1)
+  "screen" > "capture_backend": "auto" (canlı çeviride Windows 11'de WGC, olmazsa DXGI, o da olmazsa
+     GDI) | "wgc" (Windows 10'da da WGC: ekranın çevresine sarı çerçeve çizilir) | "dxgi" | "gdi"
+  "screen" > "wgc": canlı çeviride yeni yakalama yöntemi kullanılsın (varsayılan true; Ayarlar >
+     Bilgisayar'daki "FPS sayacı düşmesin (yeni ekran yakalama)" kutusu)
+  "screen" > "wgc_full_speed": yakalama yardımcı süreci normal öncelikte ve Windows'un arka plan
+     kısıtlaması olmadan çalışsın (varsayılan true)
+  "screen" > "word_check": aynı yazının iki okunuşundan İngilizce sözcük listesine göre düzgün olanı
+     geçerli olsun; iki okunuş sözcük sözcük birleştirilsin (varsayılan true; yalnızca ekran İngilizce
+     okunurken)
+  "screen" > "line_finder": Windows'un parça parça, eksik ya da yanlış yerde okuduğu satırlar yazı
+     bulucu modelle bulunsun (varsayılan true; yalnızca ekran İngilizce okunurken)
+  "screen" > "pause_when_away": oyun ekranında öne başka bir programın penceresi gelince canlı
+     çeviri beklesin (varsayılan true; Ayarlar > Çeviri'deki "Oyun önde değilken canlı çeviriyi
+     beklet" kutusu).
+     Oyuna dönünce çeviri yarım saniye sonra sürer.
+  "perf" > "monitor": performans ölçümü (varsayılan true)
+
+
+SORUN GİDERME
+-------------
+- Program hiç açılmıyorsa: önce kur.bat'ı yeniden çalıştırın (eksikleri tamamlar). Yine açılmıyorsa hata
+  yazılarını görmek için Windows tuşu + R'ye basıp şunu yazın ve Enter'a basın:
+      C:\Versanda\Versanda.bat /hata
+  Program konsol penceresiyle açılır; hata yazıları o pencerede görünür. Ayrıntılı kayıt: oyun_cevirmeni.log
+- Yazılar hiç okunmuyorsa ve durumda "OCR dil paketi yüklü değil" yazıyorsa: kur.bat'ı yeniden çalıştırın ve
+  Windows'un yönetici izni sorusuna "Evet" deyin (eksik ekran okuma dilini kurar).
+- Kısayola basınca oyunda o tuşun kendi işi de oluyorsa: yan pencerede "başka bir programda da
+  kayıtlı" uyarısı çıkmıştır; Ayarlar > Kısayollar'dan başka bir kombinasyon seçin.
+- Kısayollar oyunda çalışmıyorsa oyun yönetici olarak çalışıyor olabilir: Versanda.bat'a sağ tıklayıp
+  "Yönetici olarak çalıştır" deyin.
+- Çeviri gelmiyorsa: yan pencerede durumun altındaki satıra ya da Ayarlar > Bilgisayar > Durum'daki
+  "Çeviri" satırına bakın. İnternet yokken çeviri ancak çevrim dışı model indirilmişse yapılır ("model
+  hazır" yazar).
+- Yan pencerede "Canlı çeviri bekliyor · önde: …" yazıyorsa: oyun ekranında önde başka bir programın
+  penceresi vardır; oyuna tıklayın (çeviri yarım saniye sonra sürer). Oyundayken yazıyorsa canlı
+  çeviriyi oyun öndeyken kapatıp açın (Alt + V iki kez); düzelmezse Ayarlar > Çeviri > "Oyun önde
+  değilken canlı çeviriyi beklet" kutusunu kapatın.
+- Canlı çeviriyi açınca FPS sayacı yine yarıya iniyorsa: günlükte (oyun_cevirmeni.log) "Ekran yakalama:"
+  diye arayın. "WGC (…)" yazıyorsa yeni yöntem çalışıyordur (sayaç yine düşüyorsa bildirin);
+  "WGC kullanılamıyor (neden)" yazıyorsa program eski yönteme dönmüştür, nedeni o satırdadır.
+- Yeni sürümde yazılar okunmuyor, geç geliyor ya da program kendi çevirisini çeviriyorsa: Ayarlar >
+  Bilgisayar > "FPS sayacı düşmesin (yeni ekran yakalama)" kutusunu kapatın (yakalama eski
+  yöntemle yapılır) ve sorunu bildirin.
+- Güncellemeden sonra bir şey bozulduysa: önceki sürümün zip'i elinizdeyse Ayarlar > Bilgisayar > Güncelleme'den
+  onu seçerek geri dönebilirsiniz. Eski program dosyaları ayrıca program klasöründeki "yedek" klasöründe durur
+  (program_<eski sürüm>_<tarih>).
+- Bir ad ya da terim yanlış çevriliyorsa: Ayarlar > Çeviri > "Sözlüğü düzenle" ile oyun sözlüğüne ekleyin.
+  Sözlük bir çeviriyi bozuyorsa aynı yerdeki "Oyun sözlüğünü kullan" kutusunu kapatın ve örneği
+  bildirin.
+- Ekranın çevresinde sarı bir çerçeve görünüyorsa: WGC'nin çerçevesidir (Windows 10'da kapatılamaz;
+  "capture_backend": "wgc" yazdıysanız "auto" yapın ya da yukarıdaki kutuyu kapatın).
+- "Google çeviri isteklerini geçici olarak sınırlıyor" yazıyorsa: internetiniz çalışıyordur; Google'ın
+  ücretsiz adresi bu bağlantıdan gelen istekleri bir süre geri çeviriyor. Bu sırada Microsoft çevirir
+  (o da yanıt vermiyorsa bilgisayardaki model; durum yazısı hangisi olduğunu söyler); program yazdığı
+  saatte Google'ı kendisi yeniden dener. Yapmanız gereken bir şey yok.
+- Ayarlar penceresinde yazılar sağdan kesiliyor ya da altta yatay kaydırma çubuğu çıkıyorsa: pencereyi
+  biraz genişletin (400 pikselden dar pencerede çıkar).
+- Çevrim dışı çeviri oyunu kastırıyorsa: "translator" > "local_threads": 2.
+- Raporda "ölçülemedi" yazan satırlar: o ölçüm bu bilgisayarda alınamamıştır (raporun başındaki
+  "Alınamayan ölçümler" satırı nedenini yazar).
+- Sorun bildirmek için: https://github.com/NoThing2LoseTR/versanda (Issues bölümü).
+
+
+OYUN SÖZLÜĞÜ
+------------
+Oyunun kendi adları çevrilmesin ("Mudtooth", "Ward 13"), terimleri hep aynı çevrilsin ("Relic" → "Kalıntı") diye:
+Ayarlar > Çeviri > "Sözlüğü düzenle". Oyunun adına basınca o oyunun sözcükleri açılır; "çevrilmeyecek ad" ya da
+"İngilizce = Türkçe" girdisi eklersiniz. Program sık geçen adları kendisi de bulur. Sözlük bir çeviriyi bozuyorsa
+aynı yerdeki "Oyun sözlüğünü kullan" kutusunu kapatın.
+
+
+GİZLİLİK
+--------
+- Çevrim içi kipte ekranda okunan YAZILAR çevrilmek üzere Google'ın, gerektiğinde Microsoft'un çeviri adresine
+  gönderilir (yalnızca yazı; ekran görüntüsü gönderilmez). Çevrim dışı kipte hiçbir yazı bilgisayarınızdan çıkmaz.
+- Program Google'ın ve Microsoft'un ücretsiz, anahtarsız çeviri adreslerini kullanır. Bu adresler resmî bir hizmet
+  sözü vermez: istekleri sınırlayabilir ya da değişebilir (o zaman çeviriyi bilgisayardaki model yapar).
+- Yeni sürüm denetlenirken yalnızca programın GitHub sayfasındaki küçük bir dosya okunur.
+- Program başka hiçbir yere bilgi göndermez; hesap, kayıt, reklam yoktur. Ayarlar, çeviri belleği, günlük ve tanı
+  kayıtları program klasöründe durur.
+- "Deneme paketi" ekranda okunan yazıları, o yerlerin küçük görüntülerini ve klasör adlarını (içinde Windows
+  kullanıcı adınız olabilir) içerir: kiminle paylaştığınıza dikkat edin, herkese açık bir yere koymayın.
+
+
+LİSANSLAR
+---------
+Versanda'nın kendi kodu MIT lisanslıdır. Pakette gelen iki okuma modeli (PaddleOCR, Apache 2.0) ve sonradan
+indirilen çevrim dışı çeviri modeli (Meta NLLB-200, CC-BY-NC 4.0: ticari olmayan kullanım) kendi lisanslarını taşır.
+Hepsinin metni ve kaynağı: oyun_cevirmeni\veri\LISANS.txt
